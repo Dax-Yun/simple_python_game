@@ -2,7 +2,7 @@ import random
 
 print("Welcome to the Number Guessing Game! ")
 # Computer picks a random number between 1 and 20
-secret_number = random.randint(1, 20)
+secret_number = random.randint(1, 30)
 attempts = 0
 guess = 0
 
